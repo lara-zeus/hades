@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-hades.webp" /></a>
+<a href="https://larazeus.com"><img src="https://larazeus.com/images/lara-zeus-hades.webp?v=1" /></a>
 </p>
 
 <h4 align="center">Lara-zeus Hades let users to save forms as a draft.</h4>
