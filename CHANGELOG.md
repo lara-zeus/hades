@@ -2,6 +2,14 @@
 
 All notable changes to `Hades` will be documented in this file
 
+## 3.1.1 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/hades/pull/12
+
+**Full Changelog**: https://github.com/lara-zeus/hades/compare/3.1.0...3.1.1
+
 ## 3.0.0 - 2026-06-05
 
 ### What's Changed
